@@ -16,7 +16,7 @@ Supported AI platforms: ChatGPT, Claude, Gemini, Grok, DeepSeek, Kimi, Qwen, Per
 
 #### [MarkItDown](https://github.com/mekineer-com/markitdown/tree/local/alpine-pdf-links)
 
-Microsoft's MarkItDown converts PDFs, Word documents, spreadsheets and other files to Markdown. Our fork can link each page's text back to the original PDF so you can check a quotation with one click. We also made file type detection with Magika optional so we could run MarkItDown on Alpine Linux.
+Microsoft's MarkItDown converts PDFs, Word documents, spreadsheets and other files to Markdown. Our fork links the extracted text back to each original PDF page, so AI agents can inspect figures, diagrams and tables that Markdown fails to reproduce. We also made file type detection with Magika optional so we could run MarkItDown on Alpine Linux.
 
 ### LXQt Desktop Improvements
 
