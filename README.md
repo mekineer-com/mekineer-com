@@ -8,13 +8,13 @@ Welcome to Team GhostMaker's GitHub
 
 We'd like people to get our improvements directly from the original projects, so we've submitted pull requests to both [Convolvger](https://github.com/fahadbilalsaleem/convolvger/pulls?q=is%3Apr+author%3Amekineer-com) and [MarkItDown](https://github.com/microsoft/markitdown/pulls?q=is%3Apr+author%3Amekineer-com).
 
-#### [Convolvger](https://github.com/mekineer-com/convolvger/tree/local/shared-reader)
+#### [Convolvger](https://github.com/mekineer-com/convolvger)
 
 Give Convolvger a shared link for an AI chat and it turns the chat into Markdown. Our fork preserves tables and lets you omit tool calls and their results. It can also use Firefox to open shared conversations from Claude, Perplexity and Google AI Mode.
 
 Supported AI platforms: ChatGPT, Claude, Gemini, Grok, DeepSeek, Kimi, Qwen, Perplexity and Google AI Mode (experimental).
 
-#### [MarkItDown](https://github.com/mekineer-com/markitdown/tree/local/alpine-pdf-links)
+#### [MarkItDown](https://github.com/mekineer-com/markitdown)
 
 Microsoft's MarkItDown converts PDFs, Word documents, spreadsheets and other files to Markdown. Our fork links the extracted text back to each original PDF page, so AI agents can inspect figures, diagrams and tables that Markdown fails to reproduce. We also made file type detection with Magika optional so we could run MarkItDown on Alpine Linux.
 
@@ -26,7 +26,7 @@ Features:
 
 Critical Fixes:
 
-- [libfm-qt](https://github.com/mekineer-com/libfm-qt/tree/fix-hidden-tree-deletions-alpine-2.3) is the library behind PCManFM-Qt. Our version fixes a crash when loading file information and speeds up browsing Google Drive through rclone by skipping custom icon checks for each subfolder.
+- [libfm-qt](https://github.com/mekineer-com/libfm-qt) is the library behind PCManFM-Qt. Our version fixes a crash when loading file information and speeds up browsing Google Drive through rclone by skipping custom icon checks for each subfolder.
 
 Supporting files:
 
